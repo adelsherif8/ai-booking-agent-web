@@ -76,7 +76,7 @@ export default function Home() {
     fetch("/api/chat")
       .then((r) => r.json())
       .then(setStatus)
-      .catch(() => setStatus({ mock: true, langfuse: false, model: "gpt-4o-mini" }));
+      .catch(() => setStatus({ mock: true, langfuse: false, model: "gpt-6-luna" }));
   }, []);
 
   useEffect(() => {
